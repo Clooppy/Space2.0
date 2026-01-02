@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4767719721974516156
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7611446533462342304}
+  - component: {fileID: 1577087805722983849}
+  m_Layer: 0
+  m_Name: ConnectionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7611446533462342304
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4767719721974516156}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -6.342331, y: 2.5597692, z: -0.18667905}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1577087805722983849
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4767719721974516156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b61b56f5a580e0841b712e9b0f83d9f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  EXPO_CURRENTpowerUps: []
+  EXPO_powerUpDictionary:
+  - name: shotgun
+    rarity: 1
+    shownName: Shotgun
+    summary: Shoot 3 extra  bullets with increased spread.
+    SpeedAdd: 0.3
+    TimeToShootAdd: -0.5
+    PierceAdd: -2
+    LifetimeAdd: 0
+    SizeAdd: -0.1
+    AddBullet: 2
+    BulletSpread: 30
+    function_StartName: 
+    function_UpdateName: 
+    function_EndName: 
+    objectName: Gun
+    SpecialAbility: 
+    price: 0
+  - name: sniper
+    rarity: 1
+    shownName: Sniper
+    summary: More powerful shots, less quick though!
+    SpeedAdd: 1
+    TimeToShootAdd: -0.4
+    PierceAdd: 10
+    LifetimeAdd: 2
+    SizeAdd: 0
+    AddBullet: 0
+    BulletSpread: -10
+    function_StartName: 
+    function_UpdateName: 
+    function_EndName: 
+    objectName: Gun
+    SpecialAbility: 
+    price: 0
+  - name: bomb
+    rarity: 2
+    shownName: Bomb
+    summary: (Press F) to place powerfull bombs that explode into bullets!
+    SpeedAdd: 0
+    TimeToShootAdd: 0
+    PierceAdd: 0
+    LifetimeAdd: 0
+    SizeAdd: 0
+    AddBullet: 0
+    BulletSpread: 0
+    function_StartName: CM_bombStart
+    function_UpdateName: CM_bombUpdate
+    function_EndName: 
+    objectName: Gun
+    SpecialAbility: 
+    price: 0
+  - name: Machine Gun
+    rarity: 0
+    shownName: Machine Gun
+    summary: Really fast fire with the price of an extreme bullet spread and reduced
+      bullet size.
+    SpeedAdd: 0
+    TimeToShootAdd: 0.7
+    PierceAdd: -5
+    LifetimeAdd: -0.1
+    SizeAdd: -3
+    AddBullet: 0
+    BulletSpread: 40
+    function_StartName: 
+    function_UpdateName: 
+    function_EndName: 
+    objectName: Gun
+    SpecialAbility: Explode
+    price: 0
+  - name: Cannon Ball
+    rarity: 2
+    shownName: Cannon Ball
+    summary: Greatly increased size and peirce, with the cost of reduced reload time.
+    SpeedAdd: 0
+    TimeToShootAdd: -0.8
+    PierceAdd: 5
+    LifetimeAdd: 2
+    SizeAdd: 4
+    AddBullet: -1
+    BulletSpread: 5
+    function_StartName: 
+    function_UpdateName: 
+    function_EndName: 
+    objectName: Gun
+    SpecialAbility: 
+    price: 0
+  - name: Bubble
+    rarity: 3
+    shownName: Bubble
+    summary: Makes bullets massive with great peirce while making them move at an
+      increadibly slow speed as well as greatly increased reload time.
+    SpeedAdd: -2.5
+    TimeToShootAdd: -0.7
+    PierceAdd: 12
+    LifetimeAdd: 5
+    SizeAdd: 7
+    AddBullet: 0
+    BulletSpread: 20
+    function_StartName: 
+    function_UpdateName: 
+    function_EndName: 
+    objectName: Gun
+    SpecialAbility: 
+    price: 0
+  shotgunTesting: 0
+  sniperTesting: 0
+  bombTesting: 0
+  breakTesting: 0
